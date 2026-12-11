@@ -1061,7 +1061,7 @@ The system should manage books and their availability.
 6. Create multiple book objects.
 7. Display all books.
 
-### Complete Project Code
+<!-- ### Complete Project Code
 
 ```python
 class Book:
@@ -1165,7 +1165,7 @@ while True:
 
     else:
         print("Invalid choice!")
-```
+``` -->
 
 ### Sample Output
 
